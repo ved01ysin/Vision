@@ -21,6 +21,10 @@ Inspired by **JARVIS** from the Marvel universe, it can help with everyday tasks
 
 ## 📦 Requirements
 
+Use a desktop with a working microphone and audio output. Speech recognition uses Google's online service with the English (India) setting. Use non-sensitive phrases when testing.
+
+The entry point imports `OPENAI_API_KEY` from `config.py` at startup. Keep credentials out of version control. The Q&A path uses the legacy `openai.Completion.create` interface and may fail with newer SDKs. Try the time command first.
+
 Install the dependencies using `pip`:
 
 ```bash
@@ -47,7 +51,7 @@ pip install pyttsx3 SpeechRecognition pyaudio requests wikipedia pywhatkit pyjok
 
 1. Run the Python file:
    ```bash
-   python main.py
+   python Vision.py
    ```
 
 2. Speak a command:
@@ -66,8 +70,8 @@ pip install pyttsx3 SpeechRecognition pyaudio requests wikipedia pywhatkit pyjok
 | `wikipedia`     | Fetch summaries                |
 | `pyjokes`       | Tell random jokes              |
 | `pywhatkit`     | Open websites, play music etc. |
-| `openai` _(optional)_ | GPT-based question answering |
-| `requests`      | Optional APIs                  |
+| `openai` | GPT-based question answering |
+| `requests`      | HTTP requests                  |
 
 ---
 
